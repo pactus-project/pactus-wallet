@@ -14,4 +14,4 @@
 :HL["/_next/static/css/f6b4055afe29db5c.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"get-started","h":96,"c":"$Q2"}]]
-0:{"b":"F8bV_NogVzAxFLNw680sy","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"mO6vzpXuS8C9ddjetZa7J","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
